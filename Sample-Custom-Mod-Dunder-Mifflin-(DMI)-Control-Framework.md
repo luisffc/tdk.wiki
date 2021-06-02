@@ -1,5 +1,5 @@
 
-### The following was implemented at https://github.com/luisffc/tdk/tree/274-gnb , PR: https://github.com/turbot/tdk/pull/275
+### The following was implemented at https://github.com/luisffc/tdk/tree/274-gnb
 
 ## Overview
 [Dunder Mifflin Paper Company, Inc. (DMI)](https://en.wikipedia.org/wiki/Dunder_Mifflin) is a fictional paper sales company featured in the American television series The Office.
